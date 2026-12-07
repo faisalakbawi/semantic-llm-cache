@@ -1,0 +1,303 @@
+{
+  "questions": [
+    {
+      "id": "q01",
+      "canonical": "What is the difference between a stock and a bond?",
+      "answer": "A stock is partial ownership of a company with variable returns, while a bond is a loan to an issuer that pays fixed interest and returns principal at maturity.",
+      "paraphrases": [
+        "How do stocks differ from bonds?",
+        "Explain the difference between stocks and bonds."
+      ]
+    },
+    {
+      "id": "q02",
+      "canonical": "What is compound interest?",
+      "answer": "Compound interest is interest earned on both the original principal and the interest already added to it, so growth accelerates over time.",
+      "paraphrases": [
+        "Can you explain compound interest?",
+        "What does compound interest mean?"
+      ]
+    },
+    {
+      "id": "q03",
+      "canonical": "What is an ETF?",
+      "answer": "An ETF is an exchange-traded fund: a basket of securities that trades on an exchange like a single stock, usually tracking an index.",
+      "paraphrases": [
+        "What does ETF stand for and what is it?",
+        "Explain what an exchange-traded fund is."
+      ]
+    },
+    {
+      "id": "q04",
+      "canonical": "What is diversification in investing?",
+      "answer": "Diversification means spreading money across different assets, sectors or regions so that a loss in one holding does not sink the whole portfolio.",
+      "paraphrases": [
+        "What does it mean to diversify a portfolio?",
+        "Explain diversification in simple terms."
+      ]
+    },
+    {
+      "id": "q05",
+      "canonical": "What is inflation?",
+      "answer": "Inflation is the general rise in prices over time, which reduces how much each unit of currency can buy.",
+      "paraphrases": [
+        "Define inflation.",
+        "What does inflation mean for prices?"
+      ]
+    },
+    {
+      "id": "q06",
+      "canonical": "What is a P/E ratio?",
+      "answer": "The price-to-earnings ratio divides a company's share price by its earnings per share; it shows how much investors pay for each unit of profit.",
+      "paraphrases": [
+        "How is the price-to-earnings ratio defined?",
+        "What does a P/E ratio tell you?"
+      ]
+    },
+    {
+      "id": "q07",
+      "canonical": "What is dollar-cost averaging?",
+      "answer": "Dollar-cost averaging means investing a fixed amount at regular intervals regardless of price, which smooths the average purchase price over time.",
+      "paraphrases": [
+        "Explain dollar-cost averaging.",
+        "How does dollar-cost averaging work?"
+      ]
+    },
+    {
+      "id": "q08",
+      "canonical": "What is an index fund?",
+      "answer": "An index fund is a fund that holds the securities of a market index in the same weights, aiming to match the index's performance at low cost.",
+      "paraphrases": [
+        "What does an index fund do?",
+        "Explain how an index fund works."
+      ]
+    },
+    {
+      "id": "q09",
+      "canonical": "What is the difference between a Roth IRA and a traditional IRA?",
+      "answer": "A traditional IRA gives a tax deduction now and taxes withdrawals later; a Roth IRA takes after-tax money now and withdrawals in retirement are tax-free.",
+      "paraphrases": [
+        "How is a Roth IRA different from a traditional IRA?",
+        "Compare Roth and traditional IRAs."
+      ]
+    },
+    {
+      "id": "q10",
+      "canonical": "What is market capitalization?",
+      "answer": "Market capitalization is a company's share price multiplied by its number of outstanding shares, the total value the market assigns to it.",
+      "paraphrases": [
+        "How is market cap calculated?",
+        "What does market capitalization mean?"
+      ]
+    },
+    {
+      "id": "q11",
+      "canonical": "What is a neural network?",
+      "answer": "A neural network is a model made of layers of simple units that transform inputs with learned weights, trained by gradient descent to minimize a loss.",
+      "paraphrases": [
+        "Explain what a neural network is.",
+        "What does a neural network do?"
+      ]
+    },
+    {
+      "id": "q12",
+      "canonical": "What is overfitting in machine learning?",
+      "answer": "Overfitting is when a model learns the training data's noise instead of the underlying pattern, so it performs well in training and badly on new data.",
+      "paraphrases": [
+        "What does overfitting mean?",
+        "Explain overfitting with an example."
+      ]
+    },
+    {
+      "id": "q13",
+      "canonical": "What is a transformer model?",
+      "answer": "A transformer is a neural architecture built on self-attention that weighs how much each token matters to every other token, enabling parallel training on sequences.",
+      "paraphrases": [
+        "What does the transformer architecture do?",
+        "Explain transformer models in simple terms."
+      ]
+    },
+    {
+      "id": "q14",
+      "canonical": "What is an embedding in NLP?",
+      "answer": "An embedding is a dense vector that maps text to numbers so that texts with similar meaning end up close together in the vector space.",
+      "paraphrases": [
+        "What are text embeddings?",
+        "Explain embeddings in natural language processing."
+      ]
+    },
+    {
+      "id": "q15",
+      "canonical": "What is retrieval-augmented generation?",
+      "answer": "Retrieval-augmented generation first fetches documents relevant to the question and then has the language model answer using those documents as context.",
+      "paraphrases": [
+        "What does RAG mean in AI?",
+        "Explain retrieval-augmented generation."
+      ]
+    },
+    {
+      "id": "q16",
+      "canonical": "What is fine-tuning of a language model?",
+      "answer": "Fine-tuning continues training a pre-trained model on a smaller task-specific dataset so its behavior fits that task.",
+      "paraphrases": [
+        "What does it mean to fine-tune an LLM?",
+        "Explain fine-tuning for language models."
+      ]
+    },
+    {
+      "id": "q17",
+      "canonical": "What is a confusion matrix?",
+      "answer": "A confusion matrix is a table that counts a classifier's correct and wrong predictions per class, showing which classes get mixed up.",
+      "paraphrases": [
+        "What does a confusion matrix show?",
+        "Explain what a confusion matrix is."
+      ]
+    },
+    {
+      "id": "q18",
+      "canonical": "What is the difference between precision and recall?",
+      "answer": "Precision is the share of predicted positives that are actually positive; recall is the share of actual positives that the model finds.",
+      "paraphrases": [
+        "How do precision and recall differ?",
+        "Explain precision versus recall."
+      ]
+    },
+    {
+      "id": "q19",
+      "canonical": "What is gradient descent?",
+      "answer": "Gradient descent is an optimization loop that updates a model's parameters in the direction that reduces the loss, using the loss's gradient.",
+      "paraphrases": [
+        "How does gradient descent work?",
+        "Explain gradient descent simply."
+      ]
+    },
+    {
+      "id": "q20",
+      "canonical": "What is a token in the context of language models?",
+      "answer": "A token is a chunk of text, often a word piece or character group, that the model reads and generates as its basic unit.",
+      "paraphrases": [
+        "What does tokenization produce for an LLM?",
+        "Explain what tokens are for language models."
+      ]
+    },
+    {
+      "id": "q21",
+      "canonical": "What is a list comprehension in Python?",
+      "answer": "A list comprehension builds a list from an iterable in one expression, like [x * x for x in nums], replacing a simple append loop.",
+      "paraphrases": [
+        "How do list comprehensions work in Python?",
+        "Explain Python list comprehensions."
+      ]
+    },
+    {
+      "id": "q22",
+      "canonical": "What is the difference between a list and a tuple in Python?",
+      "answer": "A list is mutable and can be changed after creation; a tuple is immutable and cannot, which makes it usable as a dictionary key.",
+      "paraphrases": [
+        "How do lists and tuples differ in Python?",
+        "Explain the difference between Python lists and tuples."
+      ]
+    },
+    {
+      "id": "q23",
+      "canonical": "What is a decorator in Python?",
+      "answer": "A decorator is a function that wraps another function to add behavior, applied with the @ syntax above the wrapped function's definition.",
+      "paraphrases": [
+        "What do Python decorators do?",
+        "Explain how decorators work in Python."
+      ]
+    },
+    {
+      "id": "q24",
+      "canonical": "What is a virtual environment in Python?",
+      "answer": "A virtual environment is an isolated directory with its own Python interpreter and packages, so each project's dependencies stay separate.",
+      "paraphrases": [
+        "Why use a virtual environment in Python?",
+        "Explain what a Python virtual environment is."
+      ]
+    },
+    {
+      "id": "q25",
+      "canonical": "What is the difference between SQL and NoSQL databases?",
+      "answer": "SQL databases store structured rows in tables with a fixed schema and join them with SQL; NoSQL databases store flexible documents or key-values and scale horizontally more easily.",
+      "paraphrases": [
+        "How do SQL and NoSQL databases differ?",
+        "Compare SQL databases with NoSQL databases."
+      ]
+    }
+  ],
+  "near_misses": [
+    {
+      "id": "n01",
+      "prompt": "What is a convertible bond?",
+      "similar_to": "q01",
+      "why_different": "Shares the word 'bond' but asks about a specific hybrid instrument, not the stock/bond comparison."
+    },
+    {
+      "id": "n02",
+      "prompt": "What is simple interest?",
+      "similar_to": "q02",
+      "why_different": "Simple interest is the opposite mechanic of compound interest; the cached answer would be wrong."
+    },
+    {
+      "id": "n03",
+      "prompt": "What are the fees of most ETFs?",
+      "similar_to": "q03",
+      "why_different": "Asks about ETF costs, not what an ETF is."
+    },
+    {
+      "id": "n04",
+      "prompt": "What is the inflation rate formula?",
+      "similar_to": "q05",
+      "why_different": "Asks how inflation is calculated, not what it means."
+    },
+    {
+      "id": "n05",
+      "prompt": "Is a high P/E ratio good or bad?",
+      "similar_to": "q06",
+      "why_different": "Asks for an interpretation of the ratio, not its definition."
+    },
+    {
+      "id": "n06",
+      "prompt": "What are the risks of dollar-cost averaging?",
+      "similar_to": "q07",
+      "why_different": "Asks about downsides of the strategy, not what it is."
+    },
+    {
+      "id": "n07",
+      "prompt": "What is the contribution limit for a Roth IRA?",
+      "similar_to": "q09",
+      "why_different": "Asks a numeric limit, not the Roth/traditional comparison."
+    },
+    {
+      "id": "n08",
+      "prompt": "What is a recurrent neural network?",
+      "similar_to": "q11",
+      "why_different": "Asks about a specific architecture (RNN), not neural networks in general."
+    },
+    {
+      "id": "n09",
+      "prompt": "How do you prevent overfitting?",
+      "similar_to": "q12",
+      "why_different": "Asks for prevention techniques, not the definition."
+    },
+    {
+      "id": "n10",
+      "prompt": "What is the difference between RAG and fine-tuning?",
+      "similar_to": "q15",
+      "why_different": "Asks to compare two techniques; the RAG definition alone would be the wrong answer."
+    },
+    {
+      "id": "n11",
+      "prompt": "What is recall in information retrieval?",
+      "similar_to": "q18",
+      "why_different": "Similar term in a different setting; does not ask about the precision/recall pair."
+    },
+    {
+      "id": "n12",
+      "prompt": "What is a generator in Python?",
+      "similar_to": "q21",
+      "why_different": "Generators and list comprehensions share syntax ideas but are different constructs."
+    }
+  ]
+}

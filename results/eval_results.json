@@ -1,0 +1,190 @@
+{
+  "model": "intfloat/multilingual-e5-small",
+  "n_questions": 25,
+  "n_paraphrases": 50,
+  "n_near_misses": 12,
+  "sweep": [
+    {
+      "threshold": 0.7,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.71,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.72,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.73,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.74,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.75,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.76,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.77,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.78,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.79,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.8,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.81,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 1,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.82,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.83,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.84,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.85,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.86,
+      "paraphrase_hit_rate": 0.98,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 1.0
+    },
+    {
+      "threshold": 0.87,
+      "paraphrase_hit_rate": 0.94,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.8333
+    },
+    {
+      "threshold": 0.88,
+      "paraphrase_hit_rate": 0.94,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.6667
+    },
+    {
+      "threshold": 0.89,
+      "paraphrase_hit_rate": 0.94,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.6667
+    },
+    {
+      "threshold": 0.9,
+      "paraphrase_hit_rate": 0.92,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.5
+    },
+    {
+      "threshold": 0.91,
+      "paraphrase_hit_rate": 0.88,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.4167
+    },
+    {
+      "threshold": 0.92,
+      "paraphrase_hit_rate": 0.8,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.4167
+    },
+    {
+      "threshold": 0.93,
+      "paraphrase_hit_rate": 0.74,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.1667
+    },
+    {
+      "threshold": 0.94,
+      "paraphrase_hit_rate": 0.66,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.1667
+    },
+    {
+      "threshold": 0.95,
+      "paraphrase_hit_rate": 0.6,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.0833
+    },
+    {
+      "threshold": 0.96,
+      "paraphrase_hit_rate": 0.52,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.0833
+    },
+    {
+      "threshold": 0.97,
+      "paraphrase_hit_rate": 0.38,
+      "paraphrase_false_hits": 0,
+      "near_miss_false_hit_rate": 0.0
+    }
+  ],
+  "operating_point": {
+    "threshold": 0.93,
+    "paraphrase_hit_rate": 0.74,
+    "paraphrase_false_hits": 0,
+    "near_miss_false_hit_rate": 0.1667,
+    "live_paraphrase_hit_rate": 0.74,
+    "live_paraphrase_false_hits": 0,
+    "live_near_miss_false_hits": 2
+  },
+  "latency": {
+    "llm_call_ms_simulated": 400.0,
+    "embed_ms_per_query_measured": 611.1,
+    "latency_saved_per_hit_ms": -211.1
+  }
+}
